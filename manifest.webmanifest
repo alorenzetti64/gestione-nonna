@@ -1,9 +1,9 @@
 {
-  "id": "./",
-  "name": "Gestione Nonna",
+  "id": "/gestione-nonna/app",
+  "name": "GESTIONE NONNA",
   "short_name": "Gestione Nonna",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "/gestione-nonna/",
+  "scope": "/gestione-nonna/",
   "display": "standalone",
   "background_color": "#f4f3ef",
   "theme_color": "#183c42",
